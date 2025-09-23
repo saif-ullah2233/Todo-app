@@ -3,7 +3,7 @@ import React, { use, useState } from "react";
  export const Todo = () =>{
 
 const [data,setdata]=useState();
-const[shoedata,setshowdata]=useState([""]);
+const[shoedata,setshowdata]=useState([]);
 
 
 const handlechange=()=>{
@@ -28,14 +28,15 @@ const handlechange=()=>{
     <button className="btn" onClick={()=>handlechange()}>Add task</button>
 </div>
         <div className="mt-4 space-y-2">
-          {shoedata.map((item, index) => (
-            <div
-              key={index}
-              className="p-3 bg-green-200 rounded shadow text-lg font-medium"
-            >
-              {item}
-            </div>
-          ))}
+        
+        {shoedata.length > 0 && (
+  shoedata.map((item, index) => (
+    <div key={index} className="p-2 bg-green-200 rounded mb-2">
+      {item}
+    </div>
+  ))
+)}
+
         </div>
 
  </div>
