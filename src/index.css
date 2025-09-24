@@ -2,7 +2,7 @@
 
 
 .body{
-  @apply  bg-gradient-to-t to-blue-600 from-orange-800 h-150 w-full flex justify-center items-center
+  @apply  bg-gradient-to-l to-green-600 from-yellow-800 h-150 w-full flex justify-center items-center
 }
 .todo{
   @apply w-150 h-auto p-5 bg-white flex justify-center flex-col justify-center rounded-lg
@@ -23,5 +23,5 @@ btndiv{
   @apply  mt-4 w-full h-fit flex relative justify-center
 }
 .btn{
-  @apply w-100 bg-orange-500 text-white border-1 text-2xl rounded-xl ml-20 mt-4
+  @apply w-100 bg-blue-500 text-white border-1 text-2xl rounded-xl ml-20 mt-4
 }
